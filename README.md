@@ -1,14 +1,10 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Stefan Williamson 👋
 
-**(Your major) student · Future data analyst**
-
-<!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+**Business Analytics** student · Future data analyst
 
 ## About me
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I'm a Business Analytics student with a passion for sports and entrepreneurship. When I'm not diving into data, you'll find me cheering on the Eagles or running my own power washing company. I'm driven to combine my analytical skills with real-world business experience to build a career in data analytics.
 
 ## My skills
 
@@ -16,11 +12,11 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
+| Excel | 2 |
+| Python | 2 |
 | Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Machine learning | 2 |
+| Presenting to a team | 5 |
 
 ## My projects
 
@@ -29,4 +25,4 @@
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: [Stefan Williamson](https://www.linkedin.com/in/stefan-williamson-887078267/)
